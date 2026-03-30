@@ -1,0 +1,147 @@
+{
+  "nodes": {
+    "bincaml": {
+      "inputs": {
+        "infuse-src": "infuse-src",
+        "nixpkgs": "nixpkgs",
+        "pac-nix": "pac-nix"
+      },
+      "locked": {
+        "lastModified": 1774594988,
+        "narHash": "sha256-4eVceo+iFXnbRXeBzs6p4GS7zrAAI8QN8T0mlQrhVUM=",
+        "owner": "agle",
+        "repo": "bincaml",
+        "rev": "3247a8d94498bafae51259a057cde8f096e366fa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "agle",
+        "repo": "bincaml",
+        "type": "github"
+      }
+    },
+    "infuse-src": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1773019533,
+        "narHash": "sha256-A64LGUnvoMH/YNfC6/N8XWOSfJCxyy3gAL/l3Kc3o6I=",
+        "rev": "aeac34ccc42fd4c4a22fdf6c908affcfd4cf0ef5",
+        "type": "tarball",
+        "url": "https://codeberg.org/api/v1/repos/awarina/infuse.nix/archive/aeac34ccc42fd4c4a22fdf6c908affcfd4cf0ef5.tar.gz"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://codeberg.org/awarina/infuse.nix/archive/trunk.tar.gz"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1773840656,
+        "narHash": "sha256-9tpvMGFteZnd3gRQZFlRCohVpqooygFuy9yjuyRL2C0=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "9cf7092bdd603554bd8b63c216e8943cf9b12512",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1748026106,
+        "narHash": "sha256-6m1Y3/4pVw1RWTsrkAK2VMYSzG4MMIj7sqUy7o8th1o=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "063f43f2dbdef86376cc29ad646c45c46e93234c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_3": {
+      "locked": {
+        "lastModified": 1774701658,
+        "narHash": "sha256-CIS/4AMUSwUyC8X5g+5JsMRvIUL3YUfewe8K4VrbsSQ=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "b63fe7f000adcfa269967eeff72c64cafecbbebe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_4": {
+      "locked": {
+        "lastModified": 1748026106,
+        "narHash": "sha256-6m1Y3/4pVw1RWTsrkAK2VMYSzG4MMIj7sqUy7o8th1o=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "063f43f2dbdef86376cc29ad646c45c46e93234c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "pac-nix": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_2"
+      },
+      "locked": {
+        "lastModified": 1774231500,
+        "narHash": "sha256-59UoGRNQQtmN0FIOT4X6p1ysZ/9IeeNOIrrtBnySHiA=",
+        "owner": "katrinafyi",
+        "repo": "pac-nix",
+        "rev": "a98786f12102783f0afabc3da91f84cd4bf9639f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "katrinafyi",
+        "repo": "pac-nix",
+        "type": "github"
+      }
+    },
+    "pac-nix_2": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_4"
+      },
+      "locked": {
+        "lastModified": 1767641057,
+        "narHash": "sha256-0cDnzqdKaRCRuM859a9XyFupRLSO9gFM2I2u40l5kFM=",
+        "owner": "katrinafyi",
+        "repo": "pac-nix",
+        "rev": "caeb7340c1e66dc5069cafd489c7c5defe8fad68",
+        "type": "github"
+      },
+      "original": {
+        "owner": "katrinafyi",
+        "repo": "pac-nix",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "bincaml": "bincaml",
+        "nixpkgs": "nixpkgs_3",
+        "pac-nix": "pac-nix_2"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
