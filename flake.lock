@@ -7,15 +7,16 @@
         "pac-nix": "pac-nix"
       },
       "locked": {
-        "lastModified": 1774594988,
-        "narHash": "sha256-4eVceo+iFXnbRXeBzs6p4GS7zrAAI8QN8T0mlQrhVUM=",
+        "lastModified": 1774853074,
+        "narHash": "sha256-KqgGDmpud/2EccrGtD8IDv1YxFGftK6xpW1oNERFG5A=",
         "owner": "agle",
         "repo": "bincaml",
-        "rev": "3247a8d94498bafae51259a057cde8f096e366fa",
+        "rev": "21a0ba40a37fde0fb905fb184baca55f140ccdbf",
         "type": "github"
       },
       "original": {
         "owner": "agle",
+        "ref": "memory-encoding",
         "repo": "bincaml",
         "type": "github"
       }
@@ -121,11 +122,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1767641057,
-        "narHash": "sha256-0cDnzqdKaRCRuM859a9XyFupRLSO9gFM2I2u40l5kFM=",
+        "lastModified": 1774296009,
+        "narHash": "sha256-wx5wPU69XksQ7WuuIDaHoRySCbdJMJXe0oDgXZQN3dw=",
         "owner": "katrinafyi",
         "repo": "pac-nix",
-        "rev": "caeb7340c1e66dc5069cafd489c7c5defe8fad68",
+        "rev": "d0fa9138b31afeedb14d2620655c6f0af550b07d",
         "type": "github"
       },
       "original": {

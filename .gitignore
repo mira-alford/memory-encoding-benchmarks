@@ -1,3 +1,4 @@
 /target
 sv-benchmarks/
 .direnv/
+build/

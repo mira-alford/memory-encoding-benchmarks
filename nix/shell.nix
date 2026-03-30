@@ -13,13 +13,6 @@
   basil,
   asli,
   bincaml,
-
-  # rust dev
-  rustPlatform,
-  cargo,
-  rustc,
-  rust-analyzer,
-  rustfmt,
 }:
 mkShell {
   packages = [
@@ -39,12 +32,5 @@ mkShell {
     basil
     asli
     bincaml
-
-    cargo
-    rustc
-    rust-analyzer
-    rustfmt
   ];
-
-  RUST_SRC_PATH = "${rustPlatform.rustLibSrc}";
 }

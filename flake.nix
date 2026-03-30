@@ -2,7 +2,7 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
     pac-nix.url = "github:katrinafyi/pac-nix";
-    bincaml.url = "github:agle/bincaml";
+    bincaml.url = "github:agle/bincaml?ref=memory-encoding";
   };
 
   outputs =
