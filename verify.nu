@@ -30,7 +30,7 @@ $paths | par-each {|$path|
   let $log_file = $base_path + ".log"
 
   try {
-    timeout --kill-after=1.0s $time boogie $bpl_file o+e> $log_file
+    timeout --kill-after=1.0s $time boogie /useArrayAxioms /proverOpt:SOLVER=cvc5 $bpl_file o+e> $log_file
   } catch {|e|
     print $"($bpl_file) (ansi red)Timeout or Error(ansi reset)"
   }

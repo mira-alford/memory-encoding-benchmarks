@@ -2,7 +2,8 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixpkgs-unstable";
     pac-nix.url = "github:katrinafyi/pac-nix";
-    bincaml.url = "github:agle/bincaml?ref=memory-encoding";
+    # bincaml.url = "github:agle/bincaml?ref=memory-encoding";
+    bincaml.url = "path:/home/mcarthur/development/PAC/bincaml/";
   };
 
   outputs =
@@ -43,7 +44,7 @@
             asli = pac-nix.packages.${system}.asli;
             bincaml = bincaml.outputs.defaultPackage.${system};
           };
-          pkgs = import nixpkgs {
+          pkgs = import pac-nix.inputs.nixpkgs {
             inherit system;
             overlays = [ overlay ];
           };

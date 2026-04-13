@@ -8,9 +8,9 @@ do -i { mkdir $out_dir }
 # let $paths = ls ./sv-benchmarks/c/memsafety/*.c | $in.name | each { str substring ..(($in | str length) - 3) }
 let $globs = [
   ./sv-benchmarks/c/memsafety,
-  ./sv-benchmarks/c/memsafety-ext,
-  ./sv-benchmarks/c/memsafety-ext2,
-  ./sv-benchmarks/c/memsafety-ext3
+  # ./sv-benchmarks/c/memsafety-ext,
+  # ./sv-benchmarks/c/memsafety-ext2,
+  # ./sv-benchmarks/c/memsafety-ext3
 ];
 let $c_files = $globs
   | each --flatten {|x| ls $x}
@@ -19,8 +19,8 @@ let $paths = $c_files
   | $in.name
   | each { str substring ..(($in | str length) - 3) }
 
-# $paths | par-each -t 1 {|$path|
-for $path in $paths {
+$paths | par-each -t 15 {|$path|
+# for $path in $paths {
   let $out_dir = ([$out_dir, ($path | path basename)] | path join)
   do -i {
     mkdir $out_dir
@@ -60,7 +60,7 @@ for $path in $paths {
       aarch64-unknown-linux-gnu-readelf -s -r -W $out_file out+err> $elf_file
     }
     if $changed or not ($il_file| path exists) {
-      basil --dump-il $out_path -i $gts_file
+      basil --simplify --noif --dump-il $out_path -i $gts_file
     }
 
     if $changed or not ($sexp_file | path exists) {
@@ -68,6 +68,7 @@ for $path in $paths {
 \(load-il \"($il_file)\"\)
 \(run-transforms \"split-memory-encoding\"\)
 \(run-transforms \"memory-specification\"\)
+\(run-transforms \"intra-function-summaries\"\)
 \(dump-il \"($il_file_after)\"\)
 \(dump-boogie \"($bpl_file)\"\)
       " | str trim;
